@@ -1,5 +1,11 @@
 # 商标预审技能 (Trademark Pre-examination)
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
@@ -146,3 +152,33 @@ MIT License
 ---
 
 **免责声明**：本技能提供的审查意见仅供参考，不构成正式法律意见。重大商标决策请咨询专业律师。
+
+---
+
+## English
+
+> **Trademark Pre-Examination Expert Skill** — evaluates trademark registration feasibility in China across word and figurative marks under the Trademark Law, Nice Classification, and Trademark Examination Guidelines.
+
+### Features
+
+- **6-dimension examination**: Distinctiveness, absolute prohibitions (Art. 10), non-registrable grounds (Art. 11), relative conflicts, class fit, and figurative-mark checks.
+- **4-tier risk rating**: Red (do not file) / Orange (revise) / Yellow (proceed with caution) / Green (ready to file).
+- **Class strategy**: Recommends core, related, and defensive classes.
+- **Structured 3-part output**: `[Conclusion]`, `[Legal Basis]`, and `[Filing Recommendations]` (including alternative concepts for red-risk marks).
+
+### Installation
+
+```bash
+# Option 1: via ClawHub
+openclaw skills install trademark-preexam
+
+# Option 2: manual install
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/TimCheung-jx/trademark-preexam.git
+```
+
+### License & Disclaimer
+
+MIT License · Author: **[TimCheung-jx](https://github.com/TimCheung-jx)**
+
+**Disclaimer**: For informational reference only; does not constitute formal legal advice. Consult qualified IP counsel before filing.
