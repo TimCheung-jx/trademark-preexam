@@ -6,7 +6,7 @@
 
 ## 中文说明
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
 > 资深IP预审官，依据《商标法》《商品和服务分类表》《商标审查指南》，对商标名称/图形进行多维度注册可行性分析。
